@@ -59,7 +59,7 @@ if prompt:
             f"goal={goal}, diet={diet_pref}. Give practical, safe nutrition guidance with Indian options."
         )
         response = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3.5-flash-lite",
             contents=prompt,
             config={"system_instruction": system_instruction},
         )
